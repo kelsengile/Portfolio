@@ -46,15 +46,6 @@
 
 Visit Portfolio: [kelsengile.???](https://kelsengile.???)
 
-<p align="center">
-  <a href="mailto:kelsengile.dev@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/kelsen-gile-564b74299/">LinkedIn</a> ·
-  <a href="https://leetcode.com/u/kelsengile/">LeetCode</a> ·
-  <a href="https://www.instagram.com/kelsengile/">Instagram</a> ·
-  <a href="https://www.youtube.com/@KelsenGile">YouTube</a> ·
-  <a href="https://www.tiktok.com/@kelsengile">TikTok</a>
-</p>
-
 ---
 
 *Thanks for visiting!*
