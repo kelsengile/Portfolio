@@ -14,9 +14,10 @@ Consulting
 
 ## Products
 
-Templates & Assets  
-Software Products  
+Templates 
 Assets
+Software 
+
 
 ---
 
