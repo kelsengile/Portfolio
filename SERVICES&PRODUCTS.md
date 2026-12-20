@@ -6,18 +6,18 @@ Availability: Open for new projects | Response time: Within 24 hours
 
 ---
 
-## Services
+### Services:
 
-Custom Software Development  
-Maintenance & Support  
-Consulting  
+[Custom Software Development]()  
+[Maintenance & Support]()  
+[Consulting]()  
 
-## Products
+### Products:
 
-Tools  
-Assets  
-Templates  
-Software   
+[Tools]()  
+[Assets]()  
+[Templates]()  
+[Software]()   
 
 
 ---
