@@ -6,17 +6,18 @@ Availability: Open for new projects | Response time: Within 24 hours
 
 ---
 
-## Services
+### Services:
 
-Custom Software Development  
-Maintenance & Support  
-Consulting  
+[Custom Software Development]()  
+[Maintenance & Support]()  
+[Consulting]()  
 
-## Products
+### Products:
 
-Templates 
-Assets
-Software 
+[Tools]()  
+[Assets]()  
+[Templates]()  
+[Software]()   
 
 
 ---
@@ -28,4 +29,4 @@ kelsengile.dev@gmail.com
 
 # 
 
-*Last updated: September 2026*
+*Last updated: December 2026*

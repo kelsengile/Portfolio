@@ -42,16 +42,9 @@
 
 <p align="center">Welcome to my portfolio repository  :) :) :)</p>
 
-<p align="justify">Kelsen Giles portfolio website, This repository contains the source code for my personal portfolio website, showcasing my projects, skills, and experience in software development and design. It is built with a focus on clean design, responsiveness, and performance, and is continuously updated as I create and improve new work.</p>
+<p align="justify">This repository contains the source code for my personal portfolio website, showcasing my projects, skills, and experience in software development, game development, and design. It highlights my focus on developing innovative software solutions and creating engaging interactive experiences through game development, while continuously improving my skills as a developer. Built with an emphasis on clean design, responsiveness, and performance, the website is regularly updated as I create and refine new work.</p>
 
-<p align="center">
-  <a href="mailto:kelsengile.dev@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/kelsen-gile-564b74299/">LinkedIn</a> ·
-  <a href="https://leetcode.com/u/kelsengile/">LeetCode</a> ·
-  <a href="https://www.instagram.com/kelsengile/">Instagram</a> ·
-  <a href="https://www.youtube.com/@KelsenGile">YouTube</a> ·
-  <a href="https://www.tiktok.com/@kelsengile">TikTok</a>
-</p>
+Visit Portfolio: [kelsengile.???](https://kelsengile.???)
 
 ---
 
